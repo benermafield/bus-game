@@ -2,7 +2,7 @@ name: Deploy to GitHub Pages
 
 on:
   push:
-    branches: [claude/magical-keller-mk6y80, main]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
